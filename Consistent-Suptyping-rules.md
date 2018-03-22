@@ -16,12 +16,8 @@ Function application
 Union types AKA sum types
 -------------------------
 
-`e :: T | ?` means "at least T; unknown if anything else is possible".
-
-```
---------------  Commutative
-T | S ~< S | T
-```
+* `T | ?` means "at least T; unknown if anything else is possible".
+* `T | S ~< S | T` (commutative)
 
 Simplification:
 
