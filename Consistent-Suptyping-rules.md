@@ -2,6 +2,8 @@ Incomplete list of rules and reasoning.
 
 The *consistent-subtyping* relation is represented by `~<`.
 
+The sybtyping relation `<:` is defined for fully known types.
+
 Function application
 --------------------
 
@@ -20,3 +22,11 @@ Union types AKA sum types
 --------------  Commutative
 T | S ~< S | T
 ```
+
+Simplification:
+
+* T | T ==> T
+* `3 | 4 | 5 | 6` ==> `3..6`
+* T | ? ==> simplify(T) | ?
+* T | S ==> T if S <: T
+* [T] | [S] <~ [T | S]
